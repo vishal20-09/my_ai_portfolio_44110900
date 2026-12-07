@@ -3,7 +3,7 @@ import pandas as pd
 import os
 from groq import Groq
 from difflib import SequenceMatcher
-from pathlib import path
+from pathlib import Path
 
 # Page configuration
 st.set_page_config(
