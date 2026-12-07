@@ -18,9 +18,13 @@ except Exception:
     API_KEY = os.getenv("GROQ_API_KEY")
 
 # Load FAQ dataset
+# Load FAQ dataset
 @st.cache_data
 def load_faq():
-    df = pd.read_csv("data/faq.csv")
+    BASE_DIR = Path(__file__).resolve().parent
+    DATA_PATH = BASE_DIR / "data" / "faq.csv"
+
+    df = pd.read_csv(DATA_PATH)
     return df
 
 try:
